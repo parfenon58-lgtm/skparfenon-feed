@@ -1,31 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-13">
- <shop>
-  <name>СК Парфенон</name>
-  <company>ИП Васильев Д.Н.</company>
-  <url>https://skparfenon.ru</url>
-  <currencies>
-   <currency id="RUR" rate="1"/>
-  </currencies>
-  <categories>
-   <category id="1">Ворота</category>
-  </categories>
-  <offers>
-   <offer id="vorota-rasp-4000x1800" available="true">
-    <url>https://skparfenon.ru/catalog/vorota/raspashnye-4000x1800/</url>
-    <price>75000</price>
-    <currencyId>RUR</currencyId>
-    <categoryId>1</categoryId>
-    <picture>https://skparfenon.ru/m/page/b1688b85d9efac5c96f10465e864c665.jpg</picture>
-    <vendor>СК Парфенон</vendor>
-    <model>VR-4000-1800-RAL7024</model>
-    <name>Ворота распашные 4000×1800, профнастил, RAL 7024</name>
-    <description>Распашные ворота из профнастила для проёма 4000×1800 мм. Каркас створок: профтруба 40×40×2 мм, опорные столбы: 80×80×3 мм. Заполнение: профнастил С8 (RAL 7024) толщиной 0,45 мм. В комплекте: петли, засов, упоры. Гарантия 3 года.</description>
-    <param name="Ширина" unit="мм">4000</param>
-    <param name="Высота" unit="мм">1800</param>
-    <param name="Материал" unit="">профнастил С8</param>
-    <param name="Цвет" unit="">RAL 7024</param>
-   </offer>
-  </offers>
- </shop>
+<yml_catalog date="2026-12-13 22:00">
+  <shop>
+    <name>СК Парфенон</name>
+    <company>ИП Васильев Д.Н.</company>
+    <url>https://skparfenon.ru</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="1">Стройматериалы / Ворота и ограждения</category>
+    </categories>
+    <offers>
+      <offer id="vorota-rasp-4000x1800" available="true">
+        <url>https://skparfenon.ru/catalog/vorota/raspashnye-4000x1800/</url>
+        <price>75000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://skparfenon.ru/m/page/b1688b85d9efac5c96f10465e864c665.jpg</picture>
+        <vendor>СК Парфенон</vendor>
+        <model>VR-4000-1800-RAL7024</model>
+        <name>Ворота распашные 4000×1800, профнастил, RAL 7024</name>
+        <description>Распашные ворота из профнастила для проёма 4000×1800 мм. Каркас створок: профтруба 40×40×2 мм, опорные столбы: 80×80×3 мм. Заполнение: профнастил С8 (RAL 7024) толщиной 0,45 мм. В комплекте: петли, засов, упоры. Гарантия 3 года.</description>
+        <delivery>true</delivery>
+        <sales_notes>Изготовление 5–7 рабочих дней</sales_notes>
+        <param name="Ширина" unit="мм">4000</param>
+        <param name="Высота" unit="мм">1800</param>
+        <param name="Материал">профнастил С8</param>
+        <param name="Цвет">RAL 7024</param>
+      </offer>
+    </offers>
+  </shop>
 </yml_catalog>
