@@ -1,32 +1,141 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-13 22:00">
+<yml_catalog date="2026-12-17">
   <shop>
     <name>СК Парфенон</name>
     <company>ИП Васильев Д.Н.</company>
     <url>https://skparfenon.ru</url>
     <currencies>
-      <currency id="RUR" rate="1"/>
+      <currency id="RUB" rate="1"/>
     </currencies>
     <categories>
-      <category id="1">Стройматериалы / Ворота и ограждения</category>
+      <category id="1">Ворота распашные</category>
+      <category id="2">Ворота откатные</category>
+      <category id="3">Навесы</category>
+      <category id="4">Заборы</category>
     </categories>
     <offers>
-      <offer id="vorota-rasp-4000x1800" available="true">
-        <url>https://skparfenon.ru/catalog/vorota/raspashnye-4000x1800/</url>
+      <offer id="vorota-rasp-3500x1800" available="true">
+        <url>https://skparfenon.ru/catalog/vorota/raspashnye-3500x1800</url>
         <price>75000</price>
-        <currencyId>RUR</currencyId>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://skparfenon.ru/m/page/f4e76cb4ba830fd53f36aba5d428291f.jpg</picture>
+        <name>Ворота распашные 3500×1800 с калиткой, профнастил</name>
+        <description>Распашные ворота с калиткой для проёма 3500×1800 мм. Каркас 40×40×2, обрамление 40×20×2, столбы 80×80×3, заполнение профнастил Н10.40 (0,47 мм). В комплект входят: калитка, петли, засов, упоры. Комплектация рассчитана на типовой ровный участок. Гарантия 12 месяцев.</description>
+        <param name="Ширина проёма">3500 мм</param>
+        <param name="Высота">1800 мм</param>
+        <param name="Гарантия">12 месяцев</param>
+      </offer>
+      <offer id="vorota-rasp-4000x1800" available="true">
+        <url>https://skparfenon.ru/catalog/vorota/raspashnye-4000x1800</url>
+        <price>85000</price>
+        <currencyId>RUB</currencyId>
         <categoryId>1</categoryId>
         <picture>https://skparfenon.ru/m/page/b1688b85d9efac5c96f10465e864c665.jpg</picture>
-        <vendor>СК Парфенон</vendor>
-        <model>VR-4000-1800-RAL7024</model>
-        <name>Ворота распашные 4000×1800, профнастил, RAL 7024</name>
-        <description>Распашные ворота из профнастила для проёма 4000×1800 мм. Каркас створок: профтруба 40×40×2 мм, опорные столбы: 80×80×3 мм. Заполнение: профнастил С8 (RAL 7024) толщиной 0,45 мм. В комплекте: петли, засов, упоры. Гарантия 3 года.</description>
-        <delivery>true</delivery>
-        <sales_notes>Изготовление 5–7 рабочих дней</sales_notes>
-        <param name="Ширина" unit="мм">4000</param>
-        <param name="Высота" unit="мм">1800</param>
-        <param name="Материал">профнастил С8</param>
-        <param name="Цвет">RAL 7024</param>
+        <name>Ворота распашные 4000×1800 с калиткой, профнастил</name>
+        <description>Распашные ворота с калиткой для проёма 4000×1800 мм. Каркас 40×40×2, обрамление 40×20×2, столбы 80×80×3, заполнение профнастил Н10.40 (0,47 мм). В комплект входят: калитка, петли, засов, упоры. Комплектация рассчитана на типовой ровный участок. Гарантия 12 месяцев.</description>
+        <param name="Ширина проёма">4000 мм</param>
+        <param name="Высота">1800 мм</param>
+        <param name="Гарантия">12 месяцев</param>
+      </offer>
+      <offer id="vorota-rasp-4500x1800" available="true">
+        <url>https://skparfenon.ru/catalog/vorota/raspashnye-4500x1800</url>
+        <price>95000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://skparfenon.ru/m/page/deb0846efdb8cefb364d244a5ac336d3.jpg</picture>
+        <name>Ворота распашные 4500×1800 с калиткой, профнастил</name>
+        <description>Распашные ворота с калиткой для проёма 4500×1800 мм. Каркас 40×40×2, обрамление 40×20×2, столбы 80×80×3, заполнение профнастил Н10.40 (0,47 мм). В комплект входят: калитка, петли, засов, упоры. Комплектация рассчитана на типовой ровный участок. Гарантия 12 месяцев.</description>
+        <param name="Ширина проёма">4500 мм</param>
+        <param name="Высота">1800 мм</param>
+        <param name="Гарантия">12 месяцев</param>
+      </offer>
+      <offer id="vorota-otk-4000x1800" available="true">
+        <url>https://skparfenon.ru/catalog/vorota/otkatnye-4000x1800</url>
+        <price>110000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://skparfenon.ru/m/page/08449f3624e6a818b1e881308601e7cf.jpg</picture>
+        <name>Ворота откатные 4000×1800 без привода, профнастил</name>
+        <description>Откатные ворота для проёма 4000×1800 мм с комплектом фурнитуры Alutech. Каркас 60×40×2, обрамление 40×20×2, столбы 80×80×3, заполнение профнастил Н10.40 (0,47 мм). В комплект входят: роликовые опоры, направляющая балка, уловитель. Привод не входит. Комплектация рассчитана на типовой ровный участок. Гарантия 12 месяцев.</description>
+        <param name="Ширина проёма">4000 мм</param>
+        <param name="Высота">1800 мм</param>
+        <param name="Гарантия">12 месяцев</param>
+      </offer>
+      <offer id="vorota-otk-4000x1800-auto" available="true">
+        <url>https://skparfenon.ru/catalog/vorota/otkatnye-4000x1800-auto</url>
+        <price>150000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://skparfenon.ru/m/page/3ab410906fc76dd65cd0a0f37d327176.jpg</picture>
+        <name>Ворота откатные 4000×1800 с приводом, профнастил</name>
+        <description>Откатные ворота для проёма 4000×1800 мм с комплектом фурнитуры Alutech и электроприводом 220 В с пультом ДУ. Каркас 60×40×2, обрамление 40×20×2, столбы 80×80×3, заполнение профнастил Н10.40 (0,47 мм). В комплект входят: фурнитура Alutech, электропривод 220 В, пульт ДУ. Комплектация рассчитана на типовой ровный участок. Гарантия 12 месяцев.</description>
+        <param name="Ширина проёма">4000 мм</param>
+        <param name="Высота">1800 мм</param>
+        <param name="Гарантия">12 месяцев</param>
+      </offer>
+      <offer id="naves-aroch-4x6" available="true">
+        <url>https://skparfenon.ru/catalog/navesy/arochnye-4x6</url>
+        <price>205000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://skparfenon.ru/m/page/b73bb487a5116353ecaa3ccdcda9eb90.jpg</picture>
+        <name>Навес арочный 4×6 м, кровля профнастил</name>
+        <description>Арочный навес 4×6 м с кровлей из профнастила Н10.40. Каркас 80×80×3, фермы 40×40×2, высота до низа ферм 2500 мм. В комплект входят: каркас, кровельное покрытие, крепёж. Комплектация рассчитана на типовой ровный участок. Гарантия 12 месяцев.</description>
+        <param name="Ширина">4000 мм</param>
+        <param name="Длина">6000 мм</param>
+        <param name="Высота до низа ферм">2500 мм</param>
+        <param name="Гарантия">12 месяцев</param>
+      </offer>
+      <offer id="naves-odnos-4x6" available="true">
+        <url>https://skparfenon.ru/catalog/navesy/odnoskatnye-4x6</url>
+        <price>180000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://skparfenon.ru/m/page/5aeca0fad5279777bd9a720f27615d6f.jpg</picture>
+        <name>Навес односкатный 4×6 м, кровля профнастил</name>
+        <description>Односкатный навес 4×6 м с кровлей из профнастила Н10.40. Каркас 80×80×3, фермы 40×40×2, высота до низа ферм 2500 мм. В комплект входят: каркас, кровельное покрытие, крепёж. Комплектация рассчитана на типовой ровный участок. Гарантия 12 месяцев.</description>
+        <param name="Ширина">4000 мм</param>
+        <param name="Длина">6000 мм</param>
+        <param name="Высота до низа ферм">2500 мм</param>
+        <param name="Гарантия">12 месяцев</param>
+      </offer>
+      <offer id="naves-dvus-4x6" available="true">
+        <url>https://skparfenon.ru/catalog/navesy/dvuskatnye-4x6</url>
+        <price>200000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://skparfenon.ru/m/page/ee050c8832037e442c7d11ae85f30c20.jpg</picture>
+        <name>Навес двускатный 4×6 м, кровля профнастил</name>
+        <description>Двускатный навес 4×6 м с кровлей из профнастила Н10.40. Каркас 80×80×3, фермы 40×40×2, высота до низа ферм 2500 мм. В комплект входят: каркас, кровельное покрытие, крепёж. Комплектация рассчитана на типовой ровный участок. Гарантия 12 месяцев.</description>
+        <param name="Ширина">4000 мм</param>
+        <param name="Длина">6000 мм</param>
+        <param name="Высота до низа ферм">2500 мм</param>
+        <param name="Гарантия">12 месяцев</param>
+      </offer>
+      <offer id="zabor-proflist-10m" available="true">
+        <url>https://skparfenon.ru/catalog/zabory/proflist-10m</url>
+        <price>35000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://skparfenon.ru/m/page/84243208d237bfd689f177dad37e891d.jpg</picture>
+        <name>Комплект забора из профнастила 10 м.п., высота 1,8 м</name>
+        <description>Комплект забора длиной 10 м и высотой 1,8 м из профнастила Н10.40 (0,47 мм), односторонний. Столбы 60×40×2, лаги 40×20×2 (2 ряда). В комплект входят: столбы, лаги, профнастил, крепёж. Комплектация рассчитана на типовой ровный участок. Гарантия 12 месяцев.</description>
+        <param name="Длина">10000 мм</param>
+        <param name="Высота">1800 мм</param>
+        <param name="Гарантия">12 месяцев</param>
+      </offer>
+      <offer id="zabor-shtaket-10m" available="true">
+        <url>https://skparfenon.ru/catalog/zabory/evroshtaketnik-10m</url>
+        <price>40000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://skparfenon.ru/m/page/7fd608615cd9ffe3aecdadf9e561977b.jpg</picture>
+        <name>Комплект забора из евроштакетника 10 м.п., высота 1,8 м</name>
+        <description>Комплект забора длиной 10 м и высотой 1,8 м из полукруглого рифлёного евроштакетника 123 мм (0,47 мм), односторонний. Столбы 60×40×2, лаги 40×20×2 (3 ряда). В комплект входят: столбы, лаги, евроштакетник, крепёж. Комплектация рассчитана на типовой ровный участок. Гарантия 12 месяцев.</description>
+        <param name="Длина">10000 мм</param>
+        <param name="Высота">1800 мм</param>
+        <param name="Гарантия">12 месяцев</param>
       </offer>
     </offers>
   </shop>
